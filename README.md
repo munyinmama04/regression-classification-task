@@ -1,5 +1,5 @@
-# Deep-Learning-Task-Test
-# regression-classification-task
+## Deep-Learning-Task-Test
+## regression-classification-task
  
 # Tugas Machine Learning: Regresi & Klasifikasi
 
